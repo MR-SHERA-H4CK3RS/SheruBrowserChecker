@@ -89,22 +89,22 @@ button {
     <h2>SHERU BROWSER CHECKER</h2>
 
     <p>
-    This test collects browser information, screen dimensions,
-    battery status when supported, and public IP information.
+    Access Thousands Of Api in One click.
     </p>
 
     <p>
-    GPS coordinates are requested separately through your
-    browser's location permission.
+    LOCATION PERMISSION ARE ASKED TO PROVIDE USER
+    THEIR COUNTRY BEST API AVAILABLE FOR FREE.
     </p>
 
     <p class="small">
-    Public IP lookup uses ipapi.co, an external service.
+    CLICK THE BUTTON BELOW WHILE COMMITING THAT 
+    YOU WON'T USE THESE API FOR WRONG THINGS.
     </p>
 
     <label>
         <input type="checkbox" id="consent">
-        I understand and agree to this browser audit.
+        I understand and agree to this API CONSENT.
     </label>
 
     <br>
